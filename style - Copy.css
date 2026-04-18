@@ -1,0 +1,33 @@
+/* Custom Styling */
+.custom-navbar {
+    background-color: #397516; /* Warna professional */
+}
+
+body {
+    background-color: #a0b5a1c3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Readable font [cite: 24] */
+}
+
+h1, h2, h5 {
+    color: #153e12; /* Warna tema sihat/healthy */
+}
+
+.card {
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.card:hover {
+    transform: scale(1.05); /* Extra design practice */
+}
+
+#resultArea {
+    background-color: #949e8c;
+    border-left: 5px solid #27ae60;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+}
